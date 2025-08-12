@@ -1,0 +1,8 @@
+{
+  "name": "railway-hello-node",
+  "version": "1.0.0",
+  "description": "Minimal Express app for Railway verification",
+  "main": "app.js",
+  "scripts": { "start": "node app.js" },
+  "dependencies": { "express": "^4.19.2" }
+}
